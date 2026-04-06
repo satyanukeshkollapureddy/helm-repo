@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  sandeep:
+  - apiVersion: v2
+    appVersion: V1
+    created: "2026-04-06T11:08:51.737531786Z"
+    description: A Helm chart for Kubernetes
+    digest: 46e39b97fadd970f260de9911ce084e086e88a5b65b6d95631d53fd01f12422c
+    name: sandeep
+    type: application
+    urls:
+    - sandeep-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-04-06T11:08:51.736794587Z"
